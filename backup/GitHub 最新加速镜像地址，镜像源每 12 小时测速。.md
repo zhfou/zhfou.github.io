@@ -12,69 +12,69 @@
 
 | ID | 镜像 | 延迟 | 速度 | 状态 |
 |:---:|:---:|:---:|:---:|:---:|
-| 1 | xsadwsd.kdns.fr | 107 ms | 23.41 MB/s | 正常 |
-| 2 | gh.07150721.xyz | 390 ms | 17.07 MB/s | 正常 |
-| 3 | ghproxy.imciel.com | 281 ms | 14.41 MB/s | 正常 |
-| 4 | gh-proxy.com | 116 ms | 14.35 MB/s | 正常 |
-| 5 | gh.monlor.com | 267 ms | 14.35 MB/s | 正常 |
-| 6 | fastgit.cc | 310 ms | 13.51 MB/s | 正常 |
-| 7 | gh.acmsz.top | 242 ms | 13.25 MB/s | 正常 |
-| 8 | down.mxw.xx.kg | 188 ms | 12.97 MB/s | 正常 |
-| 9 | 777.z321.cc.cd | 119 ms | 12.70 MB/s | 正常 |
-| 10 | github.tbap.top | 576 ms | 12.21 MB/s | 正常 |
-| 11 | tvv.tw | 194 ms | 10.49 MB/s | 正常 |
-| 12 | gh.my-website.ccwu.cc | 207 ms | 8.12 MB/s | 正常 |
-| 13 | cdn.akaere.online | 259 ms | 7.92 MB/s | 正常 |
-| 14 | ghfile.geekertao.top | 767 ms | 7.83 MB/s | 正常 |
-| 15 | gg.z321.cc.cd | 102 ms | 6.75 MB/s | 正常 |
-| 16 | g.z321.cc.cd | 235 ms | 6.54 MB/s | 正常 |
-| 17 | cdn.gh-proxy.com | 623 ms | 5.14 MB/s | 正常 |
-| 18 | gh.noki.icu | 283 ms | 4.26 MB/s | 正常 |
-| 19 | ghproxy.felicity.land | 718 ms | 3.71 MB/s | 正常 |
-| 20 | ghfast.top | 492 ms | 3.53 MB/s | 正常 |
-| 21 | git.yylx.win | 352 ms | 3.18 MB/s | 正常 |
-| 22 | github.ednovas.xyz | 466 ms | 1.86 MB/s | 正常 |
-| 23 | git.669966.xyz | 857 ms | 1.03 MB/s | 正常 |
-| 24 | gh.sixyin.com | 836 ms | 0.52 MB/s | 正常 |
-| 25 | free.cn.eu.org | 684 ms | 0.35 MB/s | 正常 |
-| 26 | ghproxy.monkeyray.net | 4449 ms | 0.26 MB/s | 正常 |
-| 27 | gitproxy.127731.xyz | 1363 ms | 0.24 MB/s | 正常 |
-| 28 | gh.dpik.top | 4391 ms | 0.10 MB/s | 正常 |
-| 29 | g.blfrp.cn | 5348 ms | 0.02 MB/s | 正常 |
+| 1 | gg.z321.cc.cd | 114 ms | 20.17 MB/s | 正常 |
+| 2 | xsadwsd.kdns.fr | 160 ms | 19.12 MB/s | 正常 |
+| 3 | ghfast.top | 372 ms | 16.96 MB/s | 正常 |
+| 4 | 777.z321.cc.cd | 123 ms | 16.08 MB/s | 正常 |
+| 5 | gh.acmsz.top | 116 ms | 15.97 MB/s | 正常 |
+| 6 | ghproxy.imciel.com | 321 ms | 15.05 MB/s | 正常 |
+| 7 | down.mxw.xx.kg | 121 ms | 14.17 MB/s | 正常 |
+| 8 | gh.monlor.com | 236 ms | 13.92 MB/s | 正常 |
+| 9 | gh.07150721.xyz | 501 ms | 12.40 MB/s | 正常 |
+| 10 | g.z321.cc.cd | 289 ms | 10.47 MB/s | 正常 |
+| 11 | tvv.tw | 237 ms | 9.03 MB/s | 正常 |
+| 12 | cdn.akaere.online | 258 ms | 8.75 MB/s | 正常 |
+| 13 | gh.my-website.ccwu.cc | 279 ms | 7.65 MB/s | 正常 |
+| 14 | fastgit.cc | 163 ms | 7.34 MB/s | 正常 |
+| 15 | github.ednovas.xyz | 334 ms | 5.97 MB/s | 正常 |
+| 16 | cdn.gh-proxy.com | 684 ms | 5.19 MB/s | 正常 |
+| 17 | gh-proxy.com | 196 ms | 4.98 MB/s | 正常 |
+| 18 | ghproxy.felicity.land | 501 ms | 4.77 MB/s | 正常 |
+| 19 | github.tbap.top | 591 ms | 3.87 MB/s | 正常 |
+| 20 | gh.noki.icu | 575 ms | 2.70 MB/s | 正常 |
+| 21 | gh.sixyin.com | 944 ms | 2.20 MB/s | 正常 |
+| 22 | git.yylx.win | 563 ms | 1.89 MB/s | 正常 |
+| 23 | free.cn.eu.org | 664 ms | 1.41 MB/s | 正常 |
+| 24 | git.669966.xyz | 862 ms | 1.35 MB/s | 正常 |
+| 25 | gitproxy.127731.xyz | 308 ms | 0.90 MB/s | 正常 |
+| 26 | ghfile.geekertao.top | 491 ms | 0.57 MB/s | 正常 |
+| 27 | gh.dpik.top | 720 ms | 0.57 MB/s | 正常 |
+| 28 | ghproxy.monkeyray.net | 6970 ms | 0.43 MB/s | 正常 |
+| 29 | g.blfrp.cn | 6522 ms | 0.06 MB/s | 正常 |
 | 30 | github-proxy.memory-echoes.cn | — | — | 超时 |
 | 31 | jiashu.1win.eu.org | — | — | 超时 |
 | 32 | github.dpik.top | — | — | 超时 |
 | 33 | gh.inkchills.cn | — | — | 超时 |
-| 34 | gh.felicity.ac.cn | — | — | 超时 |
+| 34 | down.mxw.qzz.io | — | — | 超时 |
 | 35 | gitproxy.mrhjx.cn | — | — | 超时 |
 | 36 | gh.ddlc.top | — | — | 超时 |
 | 37 | gh.927223.xyz | — | — | 超时 |
 | 38 | ghm.078465.xyz | — | — | 超时 |
-| 39 | gh.catmak.name | — | — | 超时 |
-| 40 | ghpxy.hwinzniej.top | — | — | 超时 |
-| 41 | github.geekery.cn | — | — | 超时 |
-| 42 | ghproxy.1888866.xyz | — | — | 超时 |
-| 43 | down.mxw.qzz.io | — | — | 超时 |
+| 39 | gh.felicity.ac.cn | — | — | 超时 |
+| 40 | gh.catmak.name | — | — | 超时 |
+| 41 | ghpxy.hwinzniej.top | — | — | 超时 |
+| 42 | github.geekery.cn | — | — | 超时 |
+| 43 | ghproxy.1888866.xyz | — | — | 超时 |
 | 44 | ghp.arslantu.xyz | — | — | 超时 |
 | 45 | ghproxy.cxkpro.top | — | — | 超时 |
 | 46 | gh.idayer.com | — | — | 超时 |
 | 47 | gh.chjina.com | — | — | 超时 |
 | 48 | ghp.keleyaa.com | — | — | 超时 |
-| 49 | ghproxy.net | — | — | 超时 |
-| 50 | gh.meali.top | — | — | 超时 |
-| 51 | github.chenc.dev | — | — | 超时 |
-| 52 | github.ikgy.top | — | — | 超时 |
-| 53 | cfgh.ikgy.top | — | — | 超时 |
-| 54 | github.xxlab.tech | — | — | 超时 |
-| 55 | gh.qfmc0721.cc.cd | — | — | 超时 |
-| 56 | github.mxw.qzz.io | — | — | 超时 |
-| 57 | gh.bugdey.us.kg | — | — | 超时 |
-| 58 | gh.jasonzeng.dev | — | — | 超时 |
-| 59 | githubdog.com | — | — | 超时 |
-| 60 | js.jiangss.shop | — | — | 超时 |
-| 61 | gp.zkitefly.eu.org | — | — | 超时 |
-| 62 | gh.b52m.cn | — | — | 超时 |
-| 63 | proxy.yaoyaoling.net | — | — | 超时 |
-| 64 | gh.ruan.dpdns.org | — | — | 超时 |
-| 65 | github.nswrz.cn | — | — | 超时 |
+| 49 | gh.meali.top | — | — | 超时 |
+| 50 | github.ikgy.top | — | — | 超时 |
+| 51 | cfgh.ikgy.top | — | — | 超时 |
+| 52 | gh.qfmc0721.cc.cd | — | — | 超时 |
+| 53 | gh.bugdey.us.kg | — | — | 超时 |
+| 54 | github.mxw.qzz.io | — | — | 超时 |
+| 55 | gh.b52m.cn | — | — | 超时 |
+| 56 | gh.jasonzeng.dev | — | — | 超时 |
+| 57 | gp.zkitefly.eu.org | — | — | 超时 |
+| 58 | githubdog.com | — | — | 超时 |
+| 59 | js.jiangss.shop | — | — | 超时 |
+| 60 | ghproxy.net | — | — | 超时 |
+| 61 | github.xxlab.tech | — | — | 超时 |
+| 62 | proxy.yaoyaoling.net | — | — | 超时 |
+| 63 | gh.ruan.dpdns.org | — | — | 超时 |
+| 64 | github.nswrz.cn | — | — | 超时 |
+| 65 | github.chenc.dev | 4582 ms | — | 超时 |
 | 66 | ghf.xn--eqrr82bzpe.top | — | — | 超时 |
